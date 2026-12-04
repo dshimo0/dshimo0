@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Diego Shimohama — Engineering, science and independent building</title>
+<desc id="desc">A dark teal banner with mint orbital lines and the words Building what comes next.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102b32"/><stop offset="1" stop-color="#0b1e26"/></linearGradient></defs>
+<rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+<g fill="none" stroke="#78dbc0" opacity=".23"><circle cx="1120" cy="160" r="205"/><circle cx="1120" cy="160" r="150"/><circle cx="1120" cy="160" r="95"/><path d="M870 160h410M1120 0v320"/></g>
+<circle cx="1014" cy="54" r="6" fill="#78dbc0"/><circle cx="1213" cy="181" r="4" fill="#b4a1df"/>
+<text x="60" y="68" fill="#91d9ca" font-family="monospace" font-size="14" letter-spacing="3">ENGINEERING / SCIENCE / INDEPENDENT BUILDING</text>
+<text x="58" y="143" fill="#f1f5ef" font-family="Arial, sans-serif" font-size="51" font-weight="700" letter-spacing="-1.5">Diego Shimohama.</text>
+<text x="60" y="200" fill="#f1f5ef" font-family="Arial, sans-serif" font-size="33">Building what comes next.</text>
+<path d="M60 241h60" stroke="#78dbc0" stroke-width="3"/>
+<text x="60" y="278" fill="#b4cacb" font-family="Arial, sans-serif" font-size="18">Applied AI · Research workflows · Edge intelligence · Digital trust</text>
+</svg>
